@@ -1,3 +1,17 @@
+- id: "trec-rag-2026"
+  date: "2026-11-30"
+  year: 2026
+  title:
+    ja: "TREC 2026 RAG Track"
+    en: "TREC 2026 RAG Track"
+  organization:
+    ja: "Text Retrieval Conference (TREC)"
+    en: "Text Retrieval Conference (TREC)"
+  description:
+    ja: "米国国立標準技術研究所（NIST）が共同主催する国際評価ワークショップ TREC 2026 の文書検索・回答生成タスクで、チーム hit-u は回答の情報充足度を測る4指標で参加チームの中で最高スコアを記録しました。"
+    en: "In the document retrieval and answer generation task at TREC 2026, an international evaluation workshop co-sponsored by NIST, team hit-u achieved the highest scores among participating teams on four measures of how well answers covered the required information."
+  url: "https://www.sds.hit-u.ac.jp/4988/"
+  showInNews: false
 - id: "GDGoC Hackathon 2026"
   date: "2026-04-01"
   year: 2026
