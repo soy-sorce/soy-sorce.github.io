@@ -1,12 +1,13 @@
 ---
 import { getProfile, getLinks, getInterests } from "../utils/profile";
-import type { Locale } from "../utils/i18n";
+import { getOtherLocale, type Locale } from "../utils/i18n";
 
 interface Props {
   locale: Locale;
 }
 
 const { locale } = Astro.props;
+const alternateLocale = getOtherLocale(locale);
 const profile = getProfile();
 const links = getLinks();
 const interests = getInterests();
@@ -26,7 +27,10 @@ const githubHandle = links.github.url ? links.github.url.replace(/\/$/, "").spli
 <section class="hero" id="top">
   <div class="container">
     {githubHandle && <p class="hero-id">{githubHandle}</p>}
-    <h1>{profile.name[locale]}</h1>
+    <h1 class="hero-name">
+      <span>{profile.name[locale]}</span>
+      <span class="hero-name-alternate" lang={alternateLocale}>{profile.name[alternateLocale]}</span>
+    </h1>
     <ul class="hero-lines">
       {heroLines.map((line) => <li>{line}</li>)}
     </ul>
