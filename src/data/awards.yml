@@ -24,7 +24,7 @@
   description:
     ja: "チーム hit-u は、国立情報学研究所（NII）が主催する国際評価プロジェクト NTCIR-19 の R2C2 タスクで、パッセージ検索部門1位を獲得しました。この部門では、自然言語の質問に答える根拠となる一節を探す性能を評価します。"
     en: "Team hit-u ranked first in the Passage Retrieval subtask of R2C2, part of NTCIR-19, an international evaluation project organized by Japan’s National Institute of Informatics (NII). The subtask evaluates how well systems retrieve passages that support answers to natural-language questions."
-  url: "https://sakailab.com/r2c2/"
+  url: "https://www.sds.hit-u.ac.jp/5058/"
   showInNews: false
 - id: "GDGoC Hackathon 2026"
   date: "2026-04-01"
